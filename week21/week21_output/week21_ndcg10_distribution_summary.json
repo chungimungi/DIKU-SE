@@ -1,0 +1,11 @@
+{
+  "baseline_mean": 0.4496831482913118,
+  "few_shot_mean": 0.376224211594158,
+  "baseline_zero_count": 2687,
+  "few_shot_zero_count": 3407,
+  "baseline_ge_0_5_count": 4329,
+  "few_shot_ge_0_5_count": 3426,
+  "improved_count": 2050,
+  "hurt_count": 3983,
+  "same_count": 3967
+}

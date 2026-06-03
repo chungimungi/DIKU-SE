@@ -1,0 +1,5 @@
+unit,count,metric,min,max,median,mean
+queries,10000,words,5.0,23.0,9.0,9.0806
+queries,10000,characters,25.0,100.0,45.0,47.3043
+documents,151993,words,1.0,2219.0,82.0,91.45878428611844
+documents,151993,characters,6.0,13462.0,504.0,560.2002526432138

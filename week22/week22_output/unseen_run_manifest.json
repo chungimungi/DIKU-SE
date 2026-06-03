@@ -1,0 +1,106 @@
+[
+  {
+    "file": "aru021BAS001.txt",
+    "tag": "aru021BAS001",
+    "queries": 5000,
+    "lines": 4978950,
+    "min_docs_per_query": 29,
+    "max_docs_per_query": 1000,
+    "description": "Best seen baseline: BM25, stopword removal and Porter stemming.",
+    "index": "index_stopwords_stemming",
+    "termpipeline": "Stopwords,PorterStemmer",
+    "model_key": "bm25",
+    "params": {
+      "k1": 0.6,
+      "b": 0.75
+    },
+    "feedback": "none",
+    "fb_terms": null,
+    "fb_docs": null,
+    "fb_lambda": null,
+    "elapsed_seconds": 73.139
+  },
+  {
+    "file": "aru022BAS002.txt",
+    "tag": "aru022BAS002",
+    "queries": 5000,
+    "lines": 4978950,
+    "min_docs_per_query": 29,
+    "max_docs_per_query": 1000,
+    "description": "Non-stemmed BM25 baseline to isolate the index pipeline effect.",
+    "index": "index_stopwords",
+    "termpipeline": "Stopwords",
+    "model_key": "bm25",
+    "params": {
+      "k1": 0.6,
+      "b": 0.75
+    },
+    "feedback": "none",
+    "fb_terms": null,
+    "fb_docs": null,
+    "fb_lambda": null,
+    "elapsed_seconds": 76.792
+  },
+  {
+    "file": "aru023LMU003.txt",
+    "tag": "aru023LMU003",
+    "queries": 5000,
+    "lines": 4978950,
+    "min_docs_per_query": 29,
+    "max_docs_per_query": 1000,
+    "description": "Dirichlet language model baseline, stopword removal and Porter stemming.",
+    "index": "index_stopwords_stemming",
+    "termpipeline": "Stopwords,PorterStemmer",
+    "model_key": "dirichlet_lm",
+    "params": {
+      "mu": 500.0
+    },
+    "feedback": "none",
+    "fb_terms": null,
+    "fb_docs": null,
+    "fb_lambda": null,
+    "elapsed_seconds": 77.583
+  },
+  {
+    "file": "aru024RMF004.txt",
+    "tag": "aru024RMF004",
+    "queries": 5000,
+    "lines": 5000000,
+    "min_docs_per_query": 1000,
+    "max_docs_per_query": 1000,
+    "description": "Best Week 20 RM3 run on seen NDCG@10: BM25 + RM3.",
+    "index": "index_stopwords_stemming",
+    "termpipeline": "Stopwords,PorterStemmer",
+    "model_key": "bm25",
+    "params": {
+      "k1": 0.6,
+      "b": 0.75
+    },
+    "feedback": "rm3",
+    "fb_terms": 15,
+    "fb_docs": 10,
+    "fb_lambda": 0.65,
+    "elapsed_seconds": 152.888
+  },
+  {
+    "file": "aru025RMC005.txt",
+    "tag": "aru025RMC005",
+    "queries": 5000,
+    "lines": 5000000,
+    "min_docs_per_query": 1000,
+    "max_docs_per_query": 1000,
+    "description": "High-recall RM3 variant from the Week 20 sweep: BM25 + more expansion terms.",
+    "index": "index_stopwords_stemming",
+    "termpipeline": "Stopwords,PorterStemmer",
+    "model_key": "bm25",
+    "params": {
+      "k1": 0.6,
+      "b": 0.75
+    },
+    "feedback": "rm3",
+    "fb_terms": 25,
+    "fb_docs": 10,
+    "fb_lambda": 0.65,
+    "elapsed_seconds": 162.978
+  }
+]

@@ -1,0 +1,14 @@
+pyterrier[java]>=1.0.4
+pandas>=2.0,<3.0
+matplotlib>=3.7
+tqdm>=4.65
+pytrec_eval>=0.5
+gensim
+keybert
+sentence-transformers
+python-dotenv
+torch
+transformers>=4.51.0
+accelerate
+bitsandbytes
+vllm; platform_system != "Windows"

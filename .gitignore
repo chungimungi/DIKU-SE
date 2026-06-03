@@ -1,0 +1,13 @@
+.venv
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+
+# Dataset files
+all_best_worst_queries.csv
+test_queries.csv
+train_queries.csv
+train_qrels.csv

@@ -1,0 +1,39 @@
+{
+  "provider": "local",
+  "backend": "vllm",
+  "model": "Qwen/Qwen3.5-4B",
+  "quantization": "4bit",
+  "strategies": [
+    "few_shot"
+  ],
+  "start_topic": 0,
+  "max_terms": 6,
+  "max_new_tokens": 64,
+  "temperature": 0.0,
+  "top_p": 0.8,
+  "do_sample": false,
+  "regenerate_cache": true,
+  "grounded": true,
+  "feedback_docs": 5,
+  "enable_thinking": false,
+  "device_map": "auto",
+  "dtype": "bfloat16",
+  "batch_size": 16,
+  "max_model_len": 2048,
+  "max_num_seqs": 32,
+  "gpu_memory_utilization": 0.85,
+  "num_topics": 10000,
+  "backbone": {
+    "index": "index_stopwords_stemming",
+    "termpipeline": "Stopwords,PorterStemmer",
+    "model": "BM25",
+    "model_key": "bm25",
+    "best_params": {
+      "k1": 0.6,
+      "b": 0.75
+    },
+    "week18_metric": 0.4496831482913117,
+    "week18_mean_retrieval_ms": 11.346,
+    "metric_col": "mean_ndcg_cut_10"
+  }
+}

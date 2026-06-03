@@ -1,0 +1,61 @@
+category,backbone_model,k_rerank,qid,query,mrr_before,mrr_after,mrr_delta
+most_benefit,BM25,100,2539,where was the tv series mash filmed at,0.009900990099009901,1.0,0.9900990099009901
+most_benefit,BM25,100,9125,who sang the song you are my starship,0.009900990099009901,1.0,0.9900990099009901
+most_benefit,BM25,100,5690,what was the structure of the roman catholic church based on,0.010101010101010102,1.0,0.98989898989899
+most_benefit,BM25,100,3561,is it legal to smoke weed in egypt,0.010638297872340425,1.0,0.9893617021276596
+most_benefit,BM25,100,919,who sang if i ever fall in love,0.010752688172043012,1.0,0.989247311827957
+most_hurt,BM25,100,5371,what is the function of the protein rbcl,1.0,0.022222222222222223,-0.9777777777777777
+most_hurt,BM25,100,3979,where does the atp cp system take place,1.0,0.037037037037037035,-0.962962962962963
+most_hurt,BM25,100,4617,who sings beasts song in beauty and the beast,1.0,0.038461538461538464,-0.9615384615384616
+most_hurt,BM25,100,7095,the slow movement of a multimovement cycle is called,1.0,0.04,-0.96
+most_hurt,BM25,100,2813,when was the last school desegregated in the us,1.0,0.041666666666666664,-0.9583333333333334
+most_benefit,BM25,500,3502,do they die in war of the roses,0.0020242914979757085,1.0,0.9979757085020243
+most_benefit,BM25,500,1911,who wrote the song the king is gone,0.0022371364653243847,1.0,0.9977628635346756
+most_benefit,BM25,500,423,who is the father of modern codified acting methodology,0.0022522522522522522,1.0,0.9977477477477478
+most_benefit,BM25,500,1248,was call me by your name a book,0.0022522522522522522,1.0,0.9977477477477478
+most_benefit,BM25,500,5272,an agreement between the united states and great britain that settled fishing rights,0.0022988505747126436,1.0,0.9977011494252873
+most_hurt,BM25,500,5371,what is the function of the protein rbcl,1.0,0.008771929824561403,-0.9912280701754386
+most_hurt,BM25,500,7095,the slow movement of a multimovement cycle is called,1.0,0.010869565217391304,-0.9891304347826086
+most_hurt,BM25,500,8063,who plays christine on young and the restless,1.0,0.021739130434782608,-0.9782608695652174
+most_hurt,BM25,500,3979,where does the atp cp system take place,1.0,0.029411764705882353,-0.9705882352941176
+most_hurt,BM25,500,999,what is the minimum age for president of united states,1.0,0.034482758620689655,-0.9655172413793104
+most_benefit,BM25,1000,1284,who stars in the movie the best of me,0.0010604453870625664,1.0,0.9989395546129375
+most_benefit,BM25,1000,4648,when do new episodes of billions come out,0.0010683760683760685,1.0,0.9989316239316239
+most_benefit,BM25,1000,7799,who sings it always feels like somebody's watching me,0.0010857763300760044,1.0,0.998914223669924
+most_benefit,BM25,1000,7557,whats the dogs name in the movie up,0.001098901098901099,1.0,0.9989010989010989
+most_benefit,BM25,1000,5404,where was the movie how it ends filmed,0.0012285012285012285,1.0,0.9987714987714987
+most_hurt,BM25,1000,5371,what is the function of the protein rbcl,1.0,0.005747126436781609,-0.9942528735632183
+most_hurt,BM25,1000,7095,the slow movement of a multimovement cycle is called,1.0,0.008928571428571428,-0.9910714285714286
+most_hurt,BM25,1000,8063,who plays christine on young and the restless,1.0,0.02040816326530612,-0.9795918367346939
+most_hurt,BM25,1000,3979,where does the atp cp system take place,1.0,0.024390243902439025,-0.975609756097561
+most_hurt,BM25,1000,566,who sings the song my maserati does 185,1.0,0.025,-0.975
+most_benefit,DirichletLM,100,1862,when does tdog die in the walking dead,0.010101010101010102,1.0,0.98989898989899
+most_benefit,DirichletLM,100,6281,movie that won't be released for 100 years,0.010416666666666666,1.0,0.9895833333333334
+most_benefit,DirichletLM,100,9767,when did disney world start using magic bands,0.010526315789473684,1.0,0.9894736842105263
+most_benefit,DirichletLM,100,5853,what is the hottest temperature ever recorded in michigan,0.010638297872340425,1.0,0.9893617021276596
+most_benefit,DirichletLM,100,8685,what happens when you mix coca cola and mentos,0.010638297872340425,1.0,0.9893617021276596
+most_hurt,DirichletLM,100,9983,developmental psychologist have used a procedure called the false belief task to examine childrens,1.0,0.023809523809523808,-0.9761904761904762
+most_hurt,DirichletLM,100,5371,what is the function of the protein rbcl,1.0,0.025,-0.975
+most_hurt,DirichletLM,100,5930,where is the wine bar in only fools and horses,1.0,0.03225806451612903,-0.967741935483871
+most_hurt,DirichletLM,100,8427,who does the houston astros play in the playoffs,1.0,0.03333333333333333,-0.9666666666666667
+most_hurt,DirichletLM,100,2742,what is the joint at the top of the leg called,1.0,0.041666666666666664,-0.9583333333333334
+most_benefit,DirichletLM,500,831,a condition in which there is a lack of one or both testes,0.0020325203252032522,1.0,0.9979674796747967
+most_benefit,DirichletLM,500,300,when was the last time we had a 5 star general,0.002053388090349076,1.0,0.997946611909651
+most_benefit,DirichletLM,500,2709,where does the theory of everything take place,0.002178649237472767,1.0,0.9978213507625272
+most_benefit,DirichletLM,500,328,who sang the theme song for it's a different world,0.0022727272727272726,1.0,0.9977272727272727
+most_benefit,DirichletLM,500,1,who sang what in the world's come over you,0.0023584905660377358,1.0,0.9976415094339622
+most_hurt,DirichletLM,500,9983,developmental psychologist have used a procedure called the false belief task to examine childrens,1.0,0.009009009009009009,-0.990990990990991
+most_hurt,DirichletLM,500,5371,what is the function of the protein rbcl,1.0,0.009433962264150943,-0.9905660377358491
+most_hurt,DirichletLM,500,5930,where is the wine bar in only fools and horses,1.0,0.015151515151515152,-0.9848484848484849
+most_hurt,DirichletLM,500,3979,where does the atp cp system take place,1.0,0.030303030303030304,-0.9696969696969697
+most_hurt,DirichletLM,500,8427,who does the houston astros play in the playoffs,1.0,0.03333333333333333,-0.9666666666666667
+most_benefit,DirichletLM,1000,4324,this is us season 1 has how many episodes,0.00101010101010101,1.0,0.998989898989899
+most_benefit,DirichletLM,1000,1772,who sings the song i got 5 on it,0.001017293997965412,1.0,0.9989827060020345
+most_benefit,DirichletLM,1000,5921,who sings on thats what friends are for,0.0010741138560687433,1.0,0.9989258861439313
+most_benefit,DirichletLM,1000,4310,who wrote the book of mark in bible,0.001076426264800861,1.0,0.9989235737351991
+most_benefit,DirichletLM,1000,3502,do they die in war of the roses,0.0010822510822510823,1.0,0.9989177489177489
+most_hurt,DirichletLM,1000,5371,what is the function of the protein rbcl,1.0,0.005780346820809248,-0.9942196531791907
+most_hurt,DirichletLM,1000,9983,developmental psychologist have used a procedure called the false belief task to examine childrens,1.0,0.007246376811594203,-0.9927536231884058
+most_hurt,DirichletLM,1000,5930,where is the wine bar in only fools and horses,1.0,0.011627906976744186,-0.9883720930232558
+most_hurt,DirichletLM,1000,3979,where does the atp cp system take place,1.0,0.025,-0.975
+most_hurt,DirichletLM,1000,566,who sings the song my maserati does 185,1.0,0.02631578947368421,-0.9736842105263158

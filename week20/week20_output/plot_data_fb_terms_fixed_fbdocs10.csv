@@ -1,0 +1,8 @@
+index,model,objective,fb_terms,fb_docs,plot,val_ndcg_cut.10
+index_stopwords_stemming,bm25,ndcg_cut.10,3,10,a_fb_terms,0.4495359268241793
+index_stopwords_stemming,bm25,ndcg_cut.10,5,10,a_fb_terms,0.4509813371554042
+index_stopwords_stemming,bm25,ndcg_cut.10,8,10,a_fb_terms,0.4524762210361426
+index_stopwords_stemming,bm25,ndcg_cut.10,10,10,a_fb_terms,0.4525489950043124
+index_stopwords_stemming,bm25,ndcg_cut.10,15,10,a_fb_terms,0.4532920106540066
+index_stopwords_stemming,bm25,ndcg_cut.10,20,10,a_fb_terms,0.4534208345607434
+index_stopwords_stemming,bm25,ndcg_cut.10,25,10,a_fb_terms,0.4539728470848285

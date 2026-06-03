@@ -1,0 +1,5 @@
+index_name,termpipelines,num_documents,num_unique_terms,num_tokens,index_size_bytes,index_size_mb,index_build_time_s,avg_query_time_ms
+index_full,(none),151993,160176,14483146,131927015,125.82,23.76,376.49
+index_stopwords,Stopwords,151993,159671,8423338,66136959,63.07,16.39,21.17
+index_stemming,PorterStemmer,151993,124796,14483146,65483881,62.45,15.81,315.53
+index_stopwords_stemming,"Stopwords,PorterStemmer",151993,124533,8423338,60221266,57.43,14.15,26.14

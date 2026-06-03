@@ -1,0 +1,25 @@
+{
+  "reranker": "cross-encoder/ettin-reranker-17m-v1",
+  "reranker_url": "https://huggingface.co/cross-encoder/ettin-reranker-17m-v1",
+  "jina_listwise_max_docs": null,
+  "backbone_index": "index_stopwords_stemming",
+  "backbone_models": {
+    "bm25": {
+      "k1": 0.6,
+      "b": 0.75
+    },
+    "dirichlet_lm": {
+      "mu": 500.0
+    }
+  },
+  "k_retrieve": 1000,
+  "k_rerank_values": [
+    100,
+    500,
+    1000
+  ],
+  "num_topics": 10000,
+  "batch_size": 32,
+  "device": "cuda",
+  "week18_metrics_csv": "week18/week18_output/ranking_metrics.csv"
+}

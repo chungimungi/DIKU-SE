@@ -1,0 +1,4 @@
+*.jsonl filter=lfs diff=lfs merge=lfs -text
+week18/week18_output/trec/*.txt filter=lfs diff=lfs merge=lfs -text
+week22/week22_output/runs/*.txt filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
